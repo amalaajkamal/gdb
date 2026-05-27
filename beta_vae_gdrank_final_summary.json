@@ -1,0 +1,7 @@
+{
+  "mean_cross_correlation": 0.02371005661948626,
+  "z_r_dim": 24,
+  "z_b_dim": 16,
+  "test_ndcg10": 0,
+  "test_ips_dcg": 13.792883521230237
+}
